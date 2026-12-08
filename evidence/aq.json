@@ -1,0 +1,37 @@
+{
+ "suite": "aq",
+ "command": "make verify",
+ "result": {
+  "tests.py": {
+   "passed": 32,
+   "total": 32
+  },
+  "paper_checks.py": {
+   "passed": 37,
+   "total": 37
+  },
+  "ext.py": {
+   "passed": 41,
+   "total": 41
+  },
+  "machines.py": {
+   "passed": 28,
+   "total": 28
+  }
+ },
+ "run": {
+  "wall_s": {
+   "tests.py": 7.8,
+   "paper_checks.py": 1.4,
+   "ext.py": 1.3,
+   "machines.py": 2.2
+  },
+  "sources_sha256": "f5e302633ffbbce5109c63d336b096536f46a845f23480ea4d9d2293bee8880a",
+  "python": "3.12.1",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "sympy": "1.14.0",
+  "skia": "144.1",
+  "PIL": "13.0.0"
+ }
+}

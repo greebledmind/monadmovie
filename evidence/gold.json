@@ -1,0 +1,101 @@
+{
+ "suite": "gold",
+ "command": "make verify",
+ "result": {
+  "passages": 16,
+  "limit": 2,
+  "largest_difference": 1,
+  "per_passage": {
+   "prologue p2: dial, water, lattice": {
+    "kept_pixels": 805,
+    "kind": "checked",
+    "largest_difference": 1
+   },
+   "prologue p3: the lattice falls back": {
+    "kept_pixels": 644,
+    "kind": "checked",
+    "largest_difference": 1
+   },
+   "recap: dial, water, lattice": {
+    "kept_pixels": 895,
+    "kind": "checked",
+    "largest_difference": 1
+   },
+   "passage t2: the water recedes": {
+    "kept_pixels": 1008,
+    "kind": "checked",
+    "largest_difference": 1
+   },
+   "xreg: marks to a register": {
+    "kept_pixels": 459,
+    "kind": "checked",
+    "largest_difference": 1
+   },
+   "xa0: dial to registers": {
+    "kept_pixels": 298,
+    "kind": "checked",
+    "largest_difference": 1
+   },
+   "xcrt: dials to registers": {
+    "kept_pixels": 3435,
+    "kind": "checked",
+    "largest_difference": 1
+   },
+   "xex: pendulums to cells": {
+    "kept_pixels": 304,
+    "kind": "checked",
+    "largest_difference": 0
+   },
+   "xmodes: vessels to cells": {
+    "kept_pixels": 7595,
+    "kind": "steady",
+    "largest_difference": 0
+   },
+   "xgate: junction to network": {
+    "kept_pixels": 532,
+    "kind": "checked",
+    "largest_difference": 1
+   },
+   "passage ti: the instruments": {
+    "kept_pixels": 621,
+    "kind": "checked",
+    "largest_difference": 1
+   },
+   "xves: water to an interior": {
+    "kept_pixels": 1535,
+    "kind": "checked",
+    "largest_difference": 1
+   },
+   "xves: the water returns": {
+    "kept_pixels": 1233,
+    "kind": "checked",
+    "largest_difference": 1
+   },
+   "xmem: wires to cells": {
+    "kept_pixels": 765,
+    "kind": "checked",
+    "largest_difference": 1
+   },
+   "xsim: two machines, one map": {
+    "kept_pixels": 336,
+    "kind": "checked",
+    "largest_difference": 0
+   },
+   "xfde: three roads, one kept road": {
+    "kept_pixels": 902,
+    "kind": "steady",
+    "largest_difference": 0
+   }
+  }
+ },
+ "run": {
+  "wall_s": 2.5,
+  "sources_sha256": "966e9051f449bb1fdf6981787791a7a1029a0e1f08d8d21797b697e2db8924e0",
+  "python": "3.12.1",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "sympy": "1.14.0",
+  "skia": "144.1",
+  "PIL": "13.0.0"
+ }
+}

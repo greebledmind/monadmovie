@@ -1,0 +1,93 @@
+{
+ "suite": "stills",
+ "command": "make stills",
+ "result": {
+  "stills": [
+   {
+    "file": "docs/stills/01-first-nous.jpg",
+    "shows": "The first NOUS: a plate, before any notation",
+    "film_time_s": 150.0,
+    "timecode": "2:30.0",
+    "bytes": 86833,
+    "sha256": "94dbbc7f3f62b71d899b4ae24dd8b6dd4964c8b641c32fc5ebf10077541c5981"
+   },
+   {
+    "file": "docs/stills/02-part-i-cube.jpg",
+    "shows": "Part I: marks double to a cube",
+    "film_time_s": 342.5,
+    "timecode": "5:42.5",
+    "bytes": 50511,
+    "sha256": "cf6b41051581d53e4ee423f959598c325d7758752aa7fe5e32a1d89674ee2f17"
+   },
+   {
+    "file": "docs/stills/03-part-i-machine.jpg",
+    "shows": "Part I: the same relation as a machine",
+    "film_time_s": 554.2,
+    "timecode": "9:14.2",
+    "bytes": 86287,
+    "sha256": "3e833a62b62b1ef600b00f001752bf45a218856d1f1e441c82e91172fa9efe91"
+   },
+   {
+    "file": "docs/stills/04-part-ii-water.jpg",
+    "shows": "Part II: the still ring of water",
+    "film_time_s": 682.6,
+    "timecode": "11:22.6",
+    "bytes": 65417,
+    "sha256": "c34ead00cb59ecb510714fa4255dcad70426338bff40cfb5e15976d6bf639a8b"
+   },
+   {
+    "file": "docs/stills/05-part-iii-reversible.jpg",
+    "shows": "Part III: nothing is erased",
+    "film_time_s": 1143.8,
+    "timecode": "19:03.8",
+    "bytes": 89764,
+    "sha256": "2b406bfe1c961f7de2a9bb2813f091740c40a769abcf4f09ffaf7542dd382d9a"
+   },
+   {
+    "file": "docs/stills/06-part-iv-return.jpg",
+    "shows": "Part IV: what a return reads (A12)",
+    "film_time_s": 1335.2,
+    "timecode": "22:15.2",
+    "bytes": 56729,
+    "sha256": "2b4fc929d1292313241f2cae4be7ed70e93bd7f1cb9bf7af962cf82504eabacd"
+   },
+   {
+    "file": "docs/stills/07-part-v-shared.jpg",
+    "shows": "Part V: many devices, one space, one record (motion study 9)",
+    "film_time_s": 1844.4,
+    "timecode": "30:44.4",
+    "bytes": 79811,
+    "sha256": "182b591fd629b52b238fd15160dfae52000242ecb721317d9c8b9ed39afe53dc"
+   },
+   {
+    "file": "docs/stills/08-part-vi-158r.jpg",
+    "shows": "Part VI: what the reversible rule 158R makes of one cell",
+    "film_time_s": 2346.6,
+    "timecode": "39:06.6",
+    "bytes": 255384,
+    "sha256": "8d9a4125fc9912fde0b0670e85ec56704b8d0c26f252046766feab781d53f11d"
+   },
+   {
+    "file": "docs/stills/09-second-nous.jpg",
+    "shows": "The second NOUS: the plates return beside the gold figure",
+    "film_time_s": 2642.6,
+    "timecode": "44:02.6",
+    "bytes": 115769,
+    "sha256": "39b90cc7f055c0a1a08c41d6b65ffe7996188bf5183cbeeb2f11d2534d9e4cb0"
+   }
+  ],
+  "size_px": [
+   1280,
+   720
+  ],
+  "rendered_at": [
+   1920,
+   1080
+  ]
+ },
+ "run": {
+  "wall_s": 3.6,
+  "python": "3.12.1",
+  "fonts_substituted": []
+ }
+}

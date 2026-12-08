@@ -1,0 +1,19 @@
+name: verify
+on:
+  push:
+  pull_request:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - name: Fonts and the GL libraries skia-python loads
+        run: sudo apt-get update -q && sudo apt-get install -y -q fonts-dejavu-core fonts-dejavu-extra libegl1 libgl1 libfontconfig1
+      - name: Packages
+        run: pip install -r requirements.txt
+      - name: make verify
+        run: make verify PY=python

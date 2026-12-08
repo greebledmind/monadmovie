@@ -1,0 +1,19 @@
+{
+ "suite": "captions",
+ "command": "make verify",
+ "result": {
+  "captions_over_two_lines": 0,
+  "width_px": 596,
+  "size_pt": 12.5
+ },
+ "run": {
+  "wall_s": 0.2,
+  "sources_sha256": "feec7a9e5e430d1d29934da5494df1ae69e50ecdcfde5012c2ad0632c3987135",
+  "python": "3.12.1",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "sympy": "1.14.0",
+  "skia": "144.1",
+  "PIL": "13.0.0"
+ }
+}

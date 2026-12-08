@@ -1,0 +1,48 @@
+{
+ "suite": "pops_all",
+ "command": "make verify-pops-all",
+ "result": {
+  "stretches": [
+   {
+    "from": "0:p1",
+    "to": "24:ret",
+    "frames": 51998,
+    "largest_change_px": 120271,
+    "pops": 109
+   }
+  ],
+  "frames": 51998,
+  "pops": 109,
+  "pops_by_kind": {
+   "designed": 1,
+   "known": 14,
+   "study": 94
+  },
+  "pops_by_beat": {
+   "0:p1": 2,
+   "12:b12": 1,
+   "12:b7": 17,
+   "14:v7": 1,
+   "15:v8": 61,
+   "16:v9": 2,
+   "17:t3": 1,
+   "2:seedA": 1,
+   "2:show": 8,
+   "5:show2": 2,
+   "8:show3": 3,
+   "9:show": 10
+  },
+  "threshold_levels": 48,
+  "limit_px": 500
+ },
+ "run": {
+  "wall_s": 339.0,
+  "sources_sha256": "343856c119ce8025d99966c2cafd837255dd328b43387a9a3ea8d325aaf87683",
+  "python": "3.12.1",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "sympy": "1.14.0",
+  "skia": "144.1",
+  "PIL": "13.0.0"
+ }
+}

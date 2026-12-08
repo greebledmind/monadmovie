@@ -1,0 +1,17 @@
+NOUS – LOGOS – NOUS: content licence
+
+Copyright (c) 2026 greebled
+
+The source code in src/, the Makefile and the CI workflow are licensed under the MIT License (see LICENSE).
+
+Everything else — the documentation (README.md, AGENTS.md, docs/), the stills in docs/stills/, the evidence
+ledgers in evidence/, and the film and its renders made with this code — is licensed under the
+Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License (CC BY-NC-SA 4.0).
+
+  Summary:   https://creativecommons.org/licenses/by-nc-sa/4.0/
+  Full text: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+
+Not covered by either licence, and not included here:
+  - the Aquarius paper the film draws on, which belongs to its author;
+  - the fonts the film is set in: DejaVu Serif and DejaVu Sans Mono (Bitstream Vera / DejaVu licence) and
+    Crimson Text (SIL Open Font License 1.1), which are installed separately (see README, Setup).

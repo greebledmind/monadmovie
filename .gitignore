@@ -1,0 +1,22 @@
+# films, audio and raw frames: rebuilt by `make base` / `make film` or kept outside git
+*.mp4
+*.wav
+*.rgb
+*.part.mp4
+outputs/
+source/
+# fonts are installed, not shipped (see README, Setup)
+fonts/*.ttf
+fonts/*.otf
+# build output and caches
+bin/
+*.o
+*.so
+*.tmp
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+# Claude Code session state and worktrees
+.claude/
+.worktrees/

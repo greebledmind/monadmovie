@@ -1,0 +1,61 @@
+{
+ "suite": "pops",
+ "command": "make verify",
+ "result": {
+  "stretches": [
+   {
+    "from": "5:title",
+    "to": "5:open",
+    "frames": 4176,
+    "largest_change_px": 4164,
+    "pops": 2
+   },
+   {
+    "from": "12:title",
+    "to": "12:b12",
+    "frames": 6926,
+    "largest_change_px": 2021,
+    "pops": 18
+   },
+   {
+    "from": "17:t1",
+    "to": "17:t3",
+    "frames": 1008,
+    "largest_change_px": 2689,
+    "pops": 1
+   },
+   {
+    "from": "21:title",
+    "to": "24:ret",
+    "frames": 10056,
+    "largest_change_px": 120271,
+    "pops": 0
+   }
+  ],
+  "frames": 22166,
+  "pops": 21,
+  "pops_by_kind": {
+   "designed": 1,
+   "known": 3,
+   "study": 17
+  },
+  "pops_by_beat": {
+   "12:b12": 1,
+   "12:b7": 17,
+   "17:t3": 1,
+   "5:show2": 2
+  },
+  "threshold_levels": 48,
+  "limit_px": 500
+ },
+ "run": {
+  "wall_s": 145.9,
+  "sources_sha256": "343856c119ce8025d99966c2cafd837255dd328b43387a9a3ea8d325aaf87683",
+  "python": "3.12.1",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "sympy": "1.14.0",
+  "skia": "144.1",
+  "PIL": "13.0.0"
+ }
+}

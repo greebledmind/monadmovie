@@ -1,0 +1,68 @@
+{
+ "suite": "sound",
+ "command": "make verify-sound",
+ "result": {
+  "checks": [
+   {
+    "name": "steady",
+    "what": "flutter of the drone, as a fraction of its level",
+    "worst": 0.000998,
+    "limit": 0.03
+   },
+   {
+    "name": "present",
+    "what": "dB by which a run falls below the usual run (45 to 350 Hz)",
+    "worst": 1.55,
+    "limit": 9.0
+   },
+   {
+    "name": "joins",
+    "what": "dB dip in the 80 ms around a join",
+    "worst": 0.385,
+    "limit": 3.0
+   },
+   {
+    "name": "joins",
+    "what": "dB step across a join (0.3 s either side)",
+    "worst": 1.41,
+    "limit": 3.0
+   },
+   {
+    "name": "ends",
+    "what": "click where a tone stops, against the loudest of the half second before",
+    "worst": 1.03,
+    "limit": 2.0
+   },
+   {
+    "name": "closes",
+    "what": "dB in the last 30 ms",
+    "worst": -180.0,
+    "limit": -50.0
+   },
+   {
+    "name": "port",
+    "what": "one minus correlation with base.wav",
+    "worst": 0.00178,
+    "limit": 0.1
+   },
+   {
+    "name": "port",
+    "what": "dB away from the level of base.wav",
+    "worst": 0.0707,
+    "limit": 1.5
+   }
+  ],
+  "passed": 8,
+  "port_checked": true
+ },
+ "run": {
+  "wall_s": 63.3,
+  "sources_sha256": "55b4a83308dd5d9756b6ab5143fac264c118167927db3644c4369c9bab4748d8",
+  "python": "3.12.1",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "sympy": "1.14.0",
+  "skia": "144.1",
+  "PIL": "13.0.0"
+ }
+}
